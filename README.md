@@ -2,6 +2,7 @@
 
 > A modern web application for running an automotive repair workshop: manage customers and vehicles, schedule workshop bays, assign labour, build repair work orders, and produce invoices. Built with **.NET 10**, **Clean Architecture**, **Blazor WebAssembly**, and **SQL Server**.
 
+
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-Web%20API-512BD4?logo=dotnet&logoColor=white)](https://learn.microsoft.com/aspnet/core/)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-Database-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
